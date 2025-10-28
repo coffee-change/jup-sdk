@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@jup-ag/lend": "^0.0.102",
+    "dotenv": "^17.2.3"
+  }
+}
